@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="mn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Dixit concept</title>
+<meta name="description" content="Unofficial design concept for Dixit board game cafe in Erdenet. Sample menu.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0f1220;--ink2:#171b2e;--ivory:#f3eee3;--paper:#faf7f0;--gold:#c6a467;--muted:#6d6a63;--line:rgba(198,164,103,.35);
+--serif:"Cormorant Garamond",Georgia,serif;--sans:Inter,system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:300 16px/1.65 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+html[lang=mn] [data-en],html[lang=en] [data-mn]{display:none!important}
+.wrap{max-width:1080px;margin:auto;padding:0 24px}
+.notice{background:var(--gold);color:var(--ink);text-align:center;font-size:12px;font-weight:500;padding:7px 16px}
+header{position:sticky;top:0;z-index:9;background:rgba(15,18,32,.94);backdrop-filter:blur(10px);color:var(--ivory);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{font:600 26px var(--serif);letter-spacing:.34em;color:var(--gold)}
+.links{display:flex;gap:28px;align-items:center;font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+.links a:hover{color:var(--gold)}
+button{font:500 12px var(--sans);letter-spacing:.14em;cursor:pointer;background:none;border:1px solid var(--line);color:inherit;border-radius:99px;padding:8px 14px}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.hero{background:radial-gradient(ellipse at 75% 30%,#2b3258 0,var(--ink) 62%);color:var(--ivory);padding:96px 0 110px}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.eyebrow{font-size:11px;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:20px}
+h1{font:500 clamp(46px,7.4vw,86px)/1.02 var(--serif);margin-bottom:26px}
+h1 em,h2 em{font-style:italic;color:var(--gold)}
+.lead{max-width:440px;opacity:.78;margin-bottom:34px}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{padding:14px 26px;border:1px solid var(--gold);font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;transition:.25s}
+.btn.solid{background:var(--gold);color:var(--ink)}
+.btn:hover{background:var(--ivory);border-color:var(--ivory);color:var(--ink)}
+.fan{position:relative;height:360px}
+.card{position:absolute;left:50%;top:30px;width:184px;height:282px;margin-left:-92px;border:1px solid var(--gold);border-radius:14px;background:var(--ink2);box-shadow:0 30px 60px rgba(0,0,0,.45);transform-origin:50% 120%;padding:10px}
+.card svg{width:100%;height:100%;border:1px solid var(--line);border-radius:8px}
+.card:nth-child(1){transform:rotate(-17deg)}.card:nth-child(3){transform:rotate(17deg)}.card:nth-child(2){transform:translateY(-14px);z-index:2}
+.band{border-bottom:1px solid var(--line);text-align:center;padding:20px 24px;font:italic 500 21px var(--serif);color:#8a6f3c}
+section{padding:96px 0}
+.head{text-align:center;margin-bottom:48px}
+h2{font:500 clamp(36px,5vw,54px)/1.1 var(--serif)}
+.sub{color:var(--muted);font-size:13px;margin-top:10px}
+.tabs{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-bottom:44px}
+.tabs button{color:var(--ink);text-transform:uppercase}
+.tabs button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--ivory)}
+.menu{display:grid;grid-template-columns:1fr 1fr;gap:0 64px}
+.item{padding:20px 0;border-bottom:1px solid var(--line)}
+.row{display:flex;align-items:baseline;gap:12px;font:600 23px var(--serif)}
+.row i{flex:1;border-bottom:1px dotted #bbae91}
+.row b{font:500 15px var(--sans);white-space:nowrap}
+.item p{font-size:13px;color:var(--muted)}
+.hidden{display:none}
+.dark{background:var(--ink);color:var(--ivory)}
+.dark .sub,.dark p{color:#b8b6c0}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.box{border:1px solid var(--line);padding:34px 28px}
+.box h3{font:600 27px var(--serif);margin-bottom:8px;color:var(--gold)}
+.box p{font-size:14px}
+.num{font:italic 500 18px var(--serif);color:var(--gold)}
+.shelf{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:40px}
+.shelf span{border:1px solid var(--line);padding:10px 20px;font:500 20px var(--serif)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+dl div{display:flex;justify-content:space-between;gap:20px;padding:15px 0;border-bottom:1px solid var(--line);font-size:14px}
+dt{color:var(--muted)}dd{text-align:right}
+.status{display:inline-block;margin-bottom:14px;font-size:12px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:#8a6f3c}
+.rating{background:var(--ivory);padding:40px;text-align:center}
+.rating strong{display:block;font:500 80px/1 var(--serif)}
+.stars{display:inline-block;letter-spacing:6px;margin:8px 0;background:linear-gradient(90deg,var(--gold) 90%,#d8d2c4 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
+footer{background:var(--ink);color:#b8b6c0;text-align:center;padding:52px 24px;font-size:12px}
+footer .logo{display:block;margin-bottom:14px}
+@media(max-width:800px){
+.hero{padding:60px 0}.hero .wrap,.two,.menu,.grid3{grid-template-columns:1fr}
+.links a{display:none}.fan{height:330px}section{padding:68px 0}}
+
+/* ---------- motion ---------- */
+.btn,button,.links a,.box,.shelf span,.item{transition:background .3s,color .3s,border-color .3s,transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.btn:hover{transform:translateY(-2px)}
+.box:hover{transform:translateY(-6px);border-color:var(--gold);box-shadow:0 18px 40px rgba(0,0,0,.18)}
+.shelf span:hover{background:var(--gold);color:var(--ink);transform:translateY(-3px) rotate(-1.5deg)}
+.item:hover{transform:translateX(6px)}
+.tabs button:hover{border-color:var(--ink)}
+.links a{position:relative}
+.links a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:1px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .35s}
+.links a:hover::after{transform:scaleX(1)}
+header{transition:box-shadow .3s,background .3s}
+header.scrolled{box-shadow:0 10px 30px rgba(0,0,0,.35)}
+.hero{position:relative;overflow:hidden}
+.hero .wrap{position:relative;z-index:1}
+.sparks{position:absolute;inset:0;pointer-events:none}
+.sparks i{position:absolute;width:3px;height:3px;border-radius:50%;background:var(--gold);opacity:0;animation:twinkle 4s ease-in-out infinite}
+@keyframes twinkle{0%,100%{opacity:0;transform:scale(.5)}50%{opacity:.85;transform:scale(1.4)}}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+.hero .eyebrow,.hero h1,.hero .lead,.hero .btns{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.hero h1{animation-delay:.12s}.hero .lead{animation-delay:.26s}.hero .btns{animation-delay:.4s}
+@keyframes dealL{from{opacity:0;transform:translate(0,40px) rotate(0)}to{opacity:1;transform:rotate(-17deg)}}
+@keyframes dealR{from{opacity:0;transform:translate(0,40px) rotate(0)}to{opacity:1;transform:rotate(17deg)}}
+@keyframes dealC{from{opacity:0;transform:translateY(60px) scale(.9)}to{opacity:1;transform:translateY(-14px)}}
+@keyframes bob{0%,100%{translate:0 0}50%{translate:0 -10px}}
+.fan{animation:bob 6s ease-in-out 2s infinite}
+.card{transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.card:nth-child(1){animation:dealL 1s .5s cubic-bezier(.2,.7,.2,1) both}
+.card:nth-child(2){animation:dealC 1s .8s cubic-bezier(.2,.7,.2,1) both}
+.card:nth-child(3){animation:dealR 1s 1.1s cubic-bezier(.2,.7,.2,1) both}
+.fan:hover .card:nth-child(1){transform:rotate(-26deg) translateX(-26px)}
+.fan:hover .card:nth-child(3){transform:rotate(26deg) translateX(26px)}
+.fan:hover .card:nth-child(2){transform:translateY(-28px)}
+.card:nth-child(1),.card:nth-child(3),.card:nth-child(2){animation-fill-mode:backwards}
+.band{overflow:hidden;white-space:nowrap;padding:0}
+.band .track{display:inline-flex;animation:marq 26s linear infinite;padding:20px 0}
+.band .track span{padding-right:56px}
+.band:hover .track{animation-play-state:paused}
+@keyframes marq{to{transform:translateX(-50%)}}
+.rv{opacity:0;transform:translateY(32px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+.item:hover.rv.in{transform:translateX(6px)}
+@keyframes pop{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.menu.show .item{animation:pop .5s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i)*70ms)}
+.rating strong{font-variant-numeric:tabular-nums}
+body.swap main,body.swap section,body.swap .hero{opacity:.35;transition:opacity .2s}
+html[lang] body{transition:opacity .2s}
+.status{animation:rise .8s both}
+@media (prefers-reduced-motion:reduce){
+*,*::before,*::after{animation:none!important;transition:none!important}
+.rv{opacity:1;transform:none}
+.card:nth-child(1){transform:rotate(-17deg)}.card:nth-child(3){transform:rotate(17deg)}.card:nth-child(2){transform:translateY(-14px)}}
+</style>
+</head>
+<body id="top">
+<div class="notice"><span data-mn>Албан ёсны сайт биш, загвар хувилбар. Цэс, үнэ нь жишээ.</span><span data-en>Unofficial design concept. Menu and prices are samples.</span></div>
+<header><nav class="wrap">
+<a class="logo" href="#top">DIXIT</a>
+<div class="links">
+<a href="#menu"><span data-mn>Цэс</span><span data-en>Menu</span></a>
+<a href="#games"><span data-mn>Тоглоом</span><span data-en>Games</span></a>
+<a href="#visit"><span data-mn>Байршил</span><span data-en>Visit</span></a>
+<button id="lang" aria-label="Change language">EN</button>
+</div>
+</nav></header>
+
+<div class="hero"><div class="sparks" id="sparks" aria-hidden="true"></div><div class="wrap">
+<div>
+<p class="eyebrow"><span data-mn>Ширээний тоглоомын кафе · Эрдэнэт</span><span data-en>Board game café · Erdenet</span></p>
+<h1><span data-mn>Тоглож, инээж,<br><em>орой өнгөрүүл</em></span><span data-en>Play, talk and<br><em>linger late</em></span></h1>
+<p class="lead"><span data-mn>Кофе, пицца, тахиа, уух зүйлс болон олон төрлийн ширээний тоглоом. Өдөр бүр 10:00–24:00.</span><span data-en>Coffee, pizza, chicken, drinks and a generous shelf of board games. Open daily, 10:00 to midnight.</span></p>
+<div class="btns">
+<a class="btn solid" href="tel:+97699076914"><span data-mn>Залгах</span><span data-en>Call</span> · 9907 6914</a>
+<a class="btn" href="#menu"><span data-mn>Цэс үзэх</span><span data-en>See the menu</span></a>
+</div>
+</div>
+<div class="fan" aria-hidden="true">
+<div class="card"><svg viewBox="0 0 160 260" fill="none" stroke="#c6a467" stroke-width="1.2"><path d="M45 200V100a35 35 0 0 1 70 0v100zM58 200v-98a22 22 0 0 1 44 0v98"/><circle cx="92" cy="150" r="3"/><path d="M25 200h110M35 214h90M50 228h60"/></svg></div>
+<div class="card"><svg viewBox="0 0 160 260" fill="none" stroke="#c6a467" stroke-width="1.2"><path d="M98 52a52 52 0 1 0 22 82 42 42 0 0 1-22-82z" fill="#c6a467" fill-opacity=".18"/><path d="M42 50l4 11 11 4-11 4-4 11-4-11-11-4 11-4zM118 178l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/><path d="M20 215q30-18 60 0t60 0M20 230q30-18 60 0t60 0"/></svg></div>
+<div class="card"><svg viewBox="0 0 160 260" fill="none" stroke="#c6a467" stroke-width="1.2"><rect x="46" y="96" width="68" height="68" rx="12" transform="rotate(14 80 130)"/><g fill="#c6a467"><circle cx="66" cy="112" r="5"/><circle cx="80" cy="130" r="5"/><circle cx="94" cy="148" r="5"/></g><circle cx="80" cy="130" r="68" stroke-dasharray="2 7"/></svg></div>
+</div>
+</div></div>
+
+<div class="band" aria-label="Coffee, pizza, cocktails, games, friends"><div class="track" aria-hidden="true"><span data-mn>Кофе ✦ Пицца ✦ Коктейл ✦ Тоглоом ✦ Найзууд ✦</span><span data-en>Coffee ✦ Pizza ✦ Cocktails ✦ Games ✦ Friends ✦</span><span data-mn>Кофе ✦ Пицца ✦ Коктейл ✦ Тоглоом ✦ Найзууд ✦</span><span data-en>Coffee ✦ Pizza ✦ Cocktails ✦ Games ✦ Friends ✦</span><span data-mn>Кофе ✦ Пицца ✦ Коктейл ✦ Тоглоом ✦ Найзууд ✦</span><span data-en>Coffee ✦ Pizza ✦ Cocktails ✦ Games ✦ Friends ✦</span><span data-mn>Кофе ✦ Пицца ✦ Коктейл ✦ Тоглоом ✦ Найзууд ✦</span><span data-en>Coffee ✦ Pizza ✦ Cocktails ✦ Games ✦ Friends ✦</span><span data-mn>Кофе ✦ Пицца ✦ Коктейл ✦ Тоглоом ✦ Найзууд ✦</span><span data-en>Coffee ✦ Pizza ✦ Cocktails ✦ Games ✦ Friends ✦</span><span data-mn>Кофе ✦ Пицца ✦ Коктейл ✦ Тоглоом ✦ Найзууд ✦</span><span data-en>Coffee ✦ Pizza ✦ Cocktails ✦ Games ✦ Friends ✦</span><span data-mn>Кофе ✦ Пицца ✦ Коктейл ✦ Тоглоом ✦ Найзууд ✦</span><span data-en>Coffee ✦ Pizza ✦ Cocktails ✦ Games ✦ Friends ✦</span><span data-mn>Кофе ✦ Пицца ✦ Коктейл ✦ Тоглоом ✦ Найзууд ✦</span><span data-en>Coffee ✦ Pizza ✦ Cocktails ✦ Games ✦ Friends ✦</span></div></div>
+
+<section id="menu"><div class="wrap">
+<div class="head"><h2><span data-mn>Манай <em>цэс</em></span><span data-en>The <em>menu</em></span></h2>
+<p class="sub"><span data-mn>Жишээ цэс: нэр, үнэ нь жинхэнэ биш</span><span data-en>Sample menu: items and prices are placeholders</span></p></div>
+<div class="tabs" id="tabs"></div>
+<div id="menus"></div>
+</div></section>
+
+<section id="games" class="dark"><div class="wrap">
+<div class="head"><h2><span data-mn>Dixit <em>гэж юу вэ?</em></span><span data-en>What is <em>Dixit?</em></span></h2>
+<p class="sub"><span data-mn>Зураглалт карт дээр тулгуурласан, төсөөллийн тоглоом. 2010 оны Spiel des Jahres шагналт.</span><span data-en>A storytelling game of illustrated cards, winner of the 2010 Spiel des Jahres.</span></p></div>
+<div class="grid3">
+<div class="box"><span class="num">I</span><h3><span data-mn>Өгүүл</span><span data-en>Tell</span></h3><p><span data-mn>Нэг тоглогч картаа нууж, түүндээ тохирох үг эсвэл өгүүлбэр хэлнэ.</span><span data-en>The storyteller secretly picks a card and gives a word or phrase for it.</span></p></div>
+<div class="box"><span class="num">II</span><h3><span data-mn>Нуу</span><span data-en>Blend</span></h3><p><span data-mn>Бусад нь тэр үгэнд хамгийн ойр картаа гаргаж, бүгдийг холино.</span><span data-en>Everyone else adds the card from their hand that fits best, and all are shuffled.</span></p></div>
+<div class="box"><span class="num">III</span><h3><span data-mn>Таа</span><span data-en>Guess</span></h3><p><span data-mn>Аль нь өгүүлэгчийн карт болохыг санал өгч таана. Хэт амархан ч, хэт хэцүү ч бол болохгүй.</span><span data-en>Vote for the storyteller's card. A clue that is too easy or too hard earns the storyteller nothing.</span></p></div>
+</div>
+<div class="head" style="margin:80px 0 0"><h2><span data-mn>Тоглоомын <em>тавиур</em></span><span data-en>On the <em>shelf</em></span></h2>
+<p class="sub"><span data-mn>Зочдын сэтгэгдэлд дурдсан тоглоомууд</span><span data-en>Games that guests mention in reviews</span></p></div>
+<div class="shelf"><span>Catan</span><span>Risk</span><span>Monopoly</span><span>Pandemic</span><span>Exploding Kittens</span></div>
+</div></section>
+
+<section><div class="wrap">
+<div class="head"><h2><span data-mn>Яагаад <em>Dixit?</em></span><span data-en>Why <em>Dixit?</em></span></h2></div>
+<div class="grid3">
+<div class="box"><h3><span data-mn>Орчин</span><span data-en>Atmosphere</span></h3><p style="color:var(--muted)"><span data-mn>Эртний балгас, ид шид санагдуулам тухтай чимэглэл.</span><span data-en>Cosy décor with a feel of old ruins and magic.</span></p></div>
+<div class="box"><h3><span data-mn>Тоглоом</span><span data-en>Games</span></h3><p style="color:var(--muted)"><span data-mn>Уйдах аргагүй олон сонголт.</span><span data-en>Enough choice that nobody gets bored.</span></p></div>
+<div class="box"><h3><span data-mn>Үйлчилгээ</span><span data-en>Service</span></h3><p style="color:var(--muted)"><span data-mn>Зочид найрсаг ажилтнуудыг онцолдог.</span><span data-en>Guests speak of friendly, welcoming staff.</span></p></div>
+</div>
+</div></section>
+
+<section id="visit" style="padding-top:0"><div class="wrap two">
+<div>
+<p class="status" id="status"></p>
+<h2 style="margin-bottom:24px"><span data-mn>Биднийг <em>зочлоорой</em></span><span data-en>Come <em>visit</em></span></h2>
+<dl>
+<div><dt><span data-mn>Цагийн хуваарь</span><span data-en>Hours</span></dt><dd><span data-mn>Өдөр бүр 10:00–24:00</span><span data-en>Daily 10:00–24:00</span></dd></div>
+<div><dt><span data-mn>Хаяг</span><span data-en>Address</span></dt><dd><span data-mn>Баян-Өндөр, Эрдэнэт, Орхон 31006</span><span data-en>Bayan-Öndör, Erdenet, Orkhon 31006</span></dd></div>
+<div><dt><span data-mn>Утас</span><span data-en>Phone</span></dt><dd><a href="tel:+97699076914">+976 9907 6914</a></dd></div>
+</dl>
+<div class="btns" style="margin-top:28px"><a class="btn solid" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Dixit+Boardgame+Caffe+Erdenet&query_place_id=ChIJY2PqahZRn10RbulNZ8c4Jgc"><span data-mn>Зам заах</span><span data-en>Directions</span></a></div>
+</div>
+<div class="rating">
+<strong>4.5</strong><div class="stars" aria-hidden="true">★★★★★</div>
+<p class="sub"><span data-mn>Google Maps дээрх 44 үнэлгээ (2026.12.15-ны байдлаар)</span><span data-en>44 ratings on Google Maps, as of 15 December 2026</span></p>
+</div>
+</div></section>
+
+<footer><span class="logo">DIXIT</span>
+<span data-mn>Загвар хувилбар: Dixit кафены албан ёсны сайт биш. Мэдээллийг Google Maps-аас авсан. Цэс нь жишээ.</span>
+<span data-en>Design concept, not the official Dixit café website. Information from Google Maps. The menu is a sample.</span>
+</footer>
+
+<script>
+// Sample menu: [category mn, category en, [[mn, en, price, desc mn, desc en]]]
+const M=[
+["Кофе","Coffee",[["Американо","Americano",6500,"Эспрессо, халуун ус","Espresso and hot water"],["Латте","Latte",8500,"Зөөлөн сүүтэй","With silky milk"],["Капучино","Cappuccino",8500,"Өтгөн хөөстэй","With thick foam"],["Айс карамель латте","Iced caramel latte",10000,"Мөс, карамель","Ice and caramel"]]],
+["Ундаа","Soft drinks",[["Жимсний цай","Fruit tea",7500,"Халуун, анхилуун","Warm and fragrant"],["Матча латте","Matcha latte",9500,"Матча, сүү","Matcha and milk"],["Мохито (согтууруулах ундаагүй)","Virgin mojito",9000,"Лайм, гаа","Lime and mint"],["Халуун шоколад","Hot chocolate",8500,"Өтгөн, амтлаг","Rich and thick"]]],
+["Коктейл","Bar",[["Мохито","Mojito",16000,"Ром, лайм, гаа","Rum, lime, mint"],["Маргарита","Margarita",17000,"Текила, лайм","Tequila and lime"],["Апероль шприц","Aperol spritz",19000,"Хөөсөрсөн дарстай","With sparkling wine"],["Шар айраг","Draft beer",8000,"500 мл","500 ml"]]],
+["Пицца","Pizza",[["Маргарита пицца","Margherita",22000,"Улаан лоль, моцарелла","Tomato and mozzarella"],["Пепперони","Pepperoni",26000,"Халуун ногоотой хиам","Spicy salami"],["Тахиатай пицца","Chicken pizza",27000,"Тахиа, мөөг","Chicken and mushroom"],["Дөрвөн бяслаг","Four cheese",28000,"Дөрвөн төрлийн бяслаг","Four kinds of cheese"]]],
+["Тахиа, зууш","Chicken & bites",[["Шарсан тахиа","Fried chicken",24000,"Шаржигнуур","Crisp and golden"],["Амтат халуун далавч","Sweet chilli wings",19000,"8 ширхэг","8 pieces"],["Шарсан төмс","French fries",8000,"Соустай","With dip"],["Начос","Nachos",15000,"Бяслаг, сальса","Cheese and salsa"]]],
+["Амттан","Desserts",[["Чизкейк","Cheesecake",11000,"Жимсний соустай","With berry sauce"],["Тирамису","Tiramisu",12000,"Кофе, маскарпоне","Coffee and mascarpone"],["Брауни","Brownie",10000,"Зайрмагтай","With ice cream"],["Вафль","Waffle",13000,"Шоколад, жимс","Chocolate and fruit"]]]
+];
+const two=(m,e)=>`<span data-mn>${m}</span><span data-en>${e}</span>`;
+const tabs=document.getElementById("tabs"),menus=document.getElementById("menus");
+M.forEach(([mn,en,items],i)=>{
+  const b=document.createElement("button");b.innerHTML=two(mn,en);b.setAttribute("aria-pressed",!i);tabs.append(b);
+  const d=document.createElement("div");d.className="menu"+(i?" hidden":"");
+  d.innerHTML=items.map(([a,c,p,x,y])=>`<div class="item"><div class="row">${two(a,c)}<i></i><b>${p.toLocaleString("en-US")}₮</b></div><p>${two(x,y)}</p></div>`).join("");
+  menus.append(d);
+  b.onclick=()=>[...menus.children].forEach((el,j)=>{el.classList.toggle("hidden",j!==i);tabs.children[j].setAttribute("aria-pressed",j===i)});
+});
+const lang=document.getElementById("lang");
+lang.onclick=()=>{const r=document.documentElement;r.lang=r.lang==="mn"?"en":"mn";lang.textContent=r.lang==="mn"?"EN":"МН"};
+const h=+new Intl.DateTimeFormat("en-GB",{hour:"2-digit",hourCycle:"h23",timeZone:"Asia/Ulaanbaatar"}).format(new Date());
+document.getElementById("status").innerHTML=h>=10?two("● Одоо нээлттэй","● Open now"):two("● Хаалттай · 10:00 цагт нээнэ","● Closed · opens 10:00");
+
+// ---------- motion ----------
+(()=>{
+const reduce=matchMedia("(prefers-reduced-motion:reduce)").matches;
+// sparks
+const sp=document.getElementById("sparks");
+for(let i=0;i<26;i++){const e=document.createElement("i");e.style.cssText=`left:${Math.random()*100}%;top:${Math.random()*100}%;animation-delay:${(Math.random()*4).toFixed(2)}s;animation-duration:${(3+Math.random()*3).toFixed(1)}s`;sp.append(e)}
+// header shadow
+const hd=document.querySelector("header");
+const onS=()=>hd.classList.toggle("scrolled",scrollY>10);onS();addEventListener("scroll",onS,{passive:true});
+// scroll reveal
+const targets=[...document.querySelectorAll(".head,.box,.shelf span,.rating,#visit dl,#visit .status,#visit h2,#visit .btns,.tabs")];
+targets.forEach(el=>{el.classList.add("rv");
+  const sib=[...el.parentElement.children].filter(c=>c.classList.contains("rv"));
+  el.style.setProperty("--d",(Math.max(0,sib.indexOf(el))*0.12)+"s")});
+if(reduce||!("IntersectionObserver" in window)){targets.forEach(t=>t.classList.add("in"))}
+else{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.15,rootMargin:"0px 0px -6% 0px"});
+  targets.forEach(t=>io.observe(t))}
+// menu: staggered items on tab change
+const stagger=m=>{[...m.children].forEach((c,i)=>c.style.setProperty("--i",i));m.classList.remove("show");void m.offsetWidth;m.classList.add("show")};
+[...menus.children].forEach(m=>[...m.children].forEach((c,i)=>c.style.setProperty("--i",i)));
+[...tabs.children].forEach((b,i)=>b.addEventListener("click",()=>stagger(menus.children[i])));
+const mio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){stagger(menus.children[[...tabs.children].findIndex(b=>b.getAttribute("aria-pressed")==="true")]);mio.disconnect()}}),{threshold:.2});
+mio.observe(menus);
+// count-up rating
+const rs=document.querySelector(".rating strong");
+if(rs&&!reduce){const to=4.5;rs.textContent="0.0";
+  new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){o.disconnect();const t0=performance.now();
+    const f=t=>{const p=Math.min(1,(t-t0)/1400),v=to*(1-Math.pow(1-p,3));rs.textContent=v.toFixed(1);p<1&&requestAnimationFrame(f)};requestAnimationFrame(f)}}),{threshold:.6}).observe(rs)}
+// smooth language swap
+lang.addEventListener("click",()=>{document.body.style.opacity=.2;setTimeout(()=>document.body.style.opacity=1,180)},true);
+})();
+</script>
+</body>
+</html>
